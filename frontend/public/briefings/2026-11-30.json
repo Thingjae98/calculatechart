@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T11:38:27+09:00",
+  "is_sample": false,
+  "global": {
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "-",
+        "change_pct": null
+      },
+      {
+        "name": "Nasdaq",
+        "value": "-",
+        "change_pct": null
+      },
+      {
+        "name": "Dow",
+        "value": "-",
+        "change_pct": null
+      }
+    ],
+    "sox": {
+      "value": "-",
+      "change_pct": null,
+      "components": [
+        {
+          "name": "엔비디아 (NVDA)",
+          "value": "-",
+          "change_pct": null
+        },
+        {
+          "name": "TSMC (TSM)",
+          "value": "-",
+          "change_pct": null
+        },
+        {
+          "name": "브로드컴 (AVGO)",
+          "value": "-",
+          "change_pct": null
+        }
+      ]
+    },
+    "macro": [
+      {
+        "name": "원/달러 환율",
+        "value": "확인 불가",
+        "change": "-",
+        "tone": "flat"
+      },
+      {
+        "name": "미 국채 10년물",
+        "value": "확인 불가",
+        "change": "-",
+        "tone": "flat"
+      },
+      {
+        "name": "WTI 유가",
+        "value": "확인 불가",
+        "change": "-",
+        "tone": "flat"
+      }
+    ],
+    "headlines": [
+      "지난주 금요일(27일)은 미국 추수감사절 다음 날로, 미국 증시가 일찍 문을 닫는 짧은 거래일이었어요.",
+      "오늘 아침에는 해외 지수와 환율 수치를 정확히 확인하지 못해 숫자는 비워 두었어요.",
+      "정확한 마감 수치는 증권사 앱에서 한 번 더 확인해 주세요."
+    ]
+  },
+  "domestic": {
+    "direction": "방향 확인 필요",
+    "tone": "flat",
+    "rationale": [
+      "해외 증시·환율 수치를 확인하지 못해 오늘 방향을 단정하기 어려워요.",
+      "월요일 첫 장이라 개장 직후 외국인 매매 흐름을 먼저 보는 게 좋아요."
+    ],
+    "headlines": [
+      "오늘 확인된 국내 핵심 뉴스가 없어 생략했어요.",
+      "개장 후 시황 뉴스를 함께 확인해 주세요."
+    ],
+    "levels": "확인된 기준선이 없어요. 시초가 흐름을 먼저 지켜보세요."
+  },
+  "semis": {
+    "samsung": {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "direction": "관망",
+      "tone": "flat",
+      "momentum": "오늘 아침 확인된 새 소식이 없어요.",
+      "strategy": "무리하게 사고팔기보다 개장 후 외국인 수급을 보고 판단하세요."
+    },
+    "hynix": {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "direction": "관망",
+      "tone": "flat",
+      "momentum": "오늘 아침 확인된 새 소식이 없어요.",
+      "strategy": "큰 변동이 올 수 있으니 서두르지 말고 흐름을 보세요."
+    }
+  },
+  "top_caps": {
+    "kospi": [
+      {
+        "ticker": "095570",
+        "name": "AJ네트웍스",
+        "market": "KOSPI",
+        "close": "3,980",
+        "change_pct": 0.51,
+        "support": "3,863",
+        "resistance": "4,366",
+        "score": 52
+      },
+      {
+        "ticker": "006840",
+        "name": "AK홀딩스",
+        "market": "KOSPI",
+        "close": "7,930",
+        "change_pct": -1.61,
+        "support": "7,589",
+        "resistance": "8,058",
+        "score": 56
+      },
+      {
+        "ticker": "027410",
+        "name": "BGF",
+        "market": "KOSPI",
+        "close": "3,490",
+        "change_pct": 2.2,
+        "support": "3,375",
+        "resistance": "4,059",
+        "score": 64
+      },
+      {
+        "ticker": "282330",
+        "name": "BGF리테일",
+        "market": "KOSPI",
+        "close": "134,000",
+        "change_pct": -0.74,
+        "support": "125,377",
+        "resistance": "144,088",
+        "score": 61
+      },
+      {
+        "ticker": "138930",
+        "name": "BNK금융지주",
+        "market": "KOSPI",
+        "close": "12,530",
+        "change_pct": 0,
+        "support": "11,690",
+        "resistance": "13,780",
+        "score": 53
+      }
+    ],
+    "kosdaq": [
+      {
+        "ticker": "060310",
+        "name": "3S",
+        "market": "KOSDAQ",
+        "close": "1,158",
+        "change_pct": 1.58,
+        "support": "1,073",
+        "resistance": "1,337",
+        "score": 51
+      },
+      {
+        "ticker": "054620",
+        "name": "APS",
+        "market": "KOSDAQ",
+        "close": "3,730",
+        "change_pct": 2.33,
+        "support": "3,595",
+        "resistance": "4,090",
+        "score": 79
+      },
+      {
+        "ticker": "079810",
+        "name": "APS이노베이션",
+        "market": "KOSDAQ",
+        "close": "3,170",
+        "change_pct": 0.96,
+        "support": "2,804",
+        "resistance": "3,527",
+        "score": 68
+      },
+      {
+        "ticker": "265520",
+        "name": "AP시스템",
+        "market": "KOSDAQ",
+        "close": "15,370",
+        "change_pct": 5.27,
+        "support": "13,790",
+        "resistance": "16,900",
+        "score": 67
+      },
+      {
+        "ticker": "211270",
+        "name": "AP위성",
+        "market": "KOSDAQ",
+        "close": "9,600",
+        "change_pct": 1.8,
+        "support": "8,020",
+        "resistance": "10,063",
+        "score": 70
+      }
+    ],
+    "as_of": "2026-11-30"
+  },
+  "checklist": [
+    "개장 직후 외국인이 사는지 파는지 확인하기",
+    "원/달러 환율이 어제보다 크게 움직이는지 보기",
+    "삼성전자·SK하이닉스가 함께 움직이는지 보기"
+  ]
+}
