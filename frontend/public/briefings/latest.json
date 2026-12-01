@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T11:38:27+09:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T18:51:38+09:00",
   "is_sample": false,
   "global": {
     "indices": [
@@ -62,8 +62,7 @@
       }
     ],
     "headlines": [
-      "지난주 금요일(27일)은 미국 추수감사절 다음 날로, 미국 증시가 일찍 문을 닫는 짧은 거래일이었어요.",
-      "오늘 아침에는 해외 지수와 환율 수치를 정확히 확인하지 못해 숫자는 비워 두었어요.",
+      "미국 증시 마감 수치를 오늘 아침에는 확인하지 못해 숫자는 비워 두었어요.",
       "정확한 마감 수치는 증권사 앱에서 한 번 더 확인해 주세요."
     ]
   },
@@ -72,7 +71,7 @@
     "tone": "flat",
     "rationale": [
       "해외 증시·환율 수치를 확인하지 못해 오늘 방향을 단정하기 어려워요.",
-      "월요일 첫 장이라 개장 직후 외국인 매매 흐름을 먼저 보는 게 좋아요."
+      "12월 첫 거래일이라 개장 직후 외국인 매매 흐름을 먼저 보는 게 좋아요."
     ],
     "headlines": [
       "오늘 확인된 국내 핵심 뉴스가 없어 생략했어요.",
@@ -95,119 +94,119 @@
       "direction": "관망",
       "tone": "flat",
       "momentum": "오늘 아침 확인된 새 소식이 없어요.",
-      "strategy": "큰 변동이 올 수 있으니 서두르지 말고 흐름을 보세요."
+      "strategy": "무리하게 사고팔기보다 개장 후 외국인 수급을 보고 판단하세요."
     }
   },
   "top_caps": {
     "kospi": [
       {
-        "ticker": "095570",
-        "name": "AJ네트웍스",
+        "ticker": "402340",
+        "name": "SK스퀘어",
         "market": "KOSPI",
-        "close": "3,980",
-        "change_pct": 0.51,
-        "support": "3,863",
-        "resistance": "4,366",
-        "score": 52
+        "close": "803,000",
+        "change_pct": 3.21,
+        "support": "768,000",
+        "resistance": "957,000",
+        "score": 55
       },
       {
-        "ticker": "006840",
-        "name": "AK홀딩스",
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
         "market": "KOSPI",
-        "close": "7,930",
-        "change_pct": -1.61,
-        "support": "7,589",
-        "resistance": "8,058",
-        "score": 56
+        "close": "324,000",
+        "change_pct": 0.62,
+        "support": "289,644",
+        "resistance": "373,427",
+        "score": 70
       },
       {
-        "ticker": "027410",
-        "name": "BGF",
+        "ticker": "009150",
+        "name": "삼성전기",
         "market": "KOSPI",
-        "close": "3,490",
-        "change_pct": 2.2,
-        "support": "3,375",
-        "resistance": "4,059",
-        "score": 64
+        "close": "947,000",
+        "change_pct": 3.61,
+        "support": "865,000",
+        "resistance": "1,164,000",
+        "score": 71
       },
       {
-        "ticker": "282330",
-        "name": "BGF리테일",
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
         "market": "KOSPI",
-        "close": "134,000",
-        "change_pct": -0.74,
-        "support": "125,377",
-        "resistance": "144,088",
-        "score": 61
+        "close": "1,303,000",
+        "change_pct": -3.27,
+        "support": "1,291,520",
+        "resistance": "1,442,018",
+        "score": 62
       },
       {
-        "ticker": "138930",
-        "name": "BNK금융지주",
+        "ticker": "005380",
+        "name": "현대차",
         "market": "KOSPI",
-        "close": "12,530",
-        "change_pct": 0,
-        "support": "11,690",
-        "resistance": "13,780",
-        "score": 53
+        "close": "279,000",
+        "change_pct": -0.71,
+        "support": "240,500",
+        "resistance": "321,999",
+        "score": 74
       }
     ],
     "kosdaq": [
       {
-        "ticker": "060310",
-        "name": "3S",
+        "ticker": "196170",
+        "name": "알테오젠",
         "market": "KOSDAQ",
-        "close": "1,158",
-        "change_pct": 1.58,
-        "support": "1,073",
-        "resistance": "1,337",
-        "score": 51
+        "close": "190,700",
+        "change_pct": -1.65,
+        "support": "158,000",
+        "resistance": "224,000",
+        "score": 81
       },
       {
-        "ticker": "054620",
-        "name": "APS",
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
         "market": "KOSDAQ",
-        "close": "3,730",
-        "change_pct": 2.33,
-        "support": "3,595",
-        "resistance": "4,090",
-        "score": 79
+        "close": "584,000",
+        "change_pct": 1.21,
+        "support": "516,000",
+        "resistance": "633,000",
+        "score": 34
       },
       {
-        "ticker": "079810",
-        "name": "APS이노베이션",
+        "ticker": "086520",
+        "name": "에코프로",
         "market": "KOSDAQ",
-        "close": "3,170",
-        "change_pct": 0.96,
-        "support": "2,804",
-        "resistance": "3,527",
-        "score": 68
+        "close": "74,700",
+        "change_pct": -1.45,
+        "support": "61,933",
+        "resistance": "77,865",
+        "score": 69
       },
       {
-        "ticker": "265520",
-        "name": "AP시스템",
+        "ticker": "247540",
+        "name": "에코프로비엠",
         "market": "KOSDAQ",
-        "close": "15,370",
-        "change_pct": 5.27,
-        "support": "13,790",
-        "resistance": "16,900",
-        "score": 67
+        "close": "94,100",
+        "change_pct": -1.26,
+        "support": "75,881",
+        "resistance": "96,400",
+        "score": 63
       },
       {
-        "ticker": "211270",
-        "name": "AP위성",
+        "ticker": "036930",
+        "name": "주성엔지니어링",
         "market": "KOSDAQ",
-        "close": "9,600",
-        "change_pct": 1.8,
-        "support": "8,020",
-        "resistance": "10,063",
-        "score": 70
+        "close": "165,500",
+        "change_pct": -0.84,
+        "support": "160,966",
+        "resistance": "184,617",
+        "score": 75
       }
     ],
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-01"
   },
   "checklist": [
     "개장 직후 외국인이 사는지 파는지 확인하기",
-    "원/달러 환율이 어제보다 크게 움직이는지 보기",
-    "삼성전자·SK하이닉스가 함께 움직이는지 보기"
+    "원/달러 환율이 어제보다 오르는지 내리는지 보기",
+    "삼성전자·SK하이닉스 시초가 흐름 지켜보기"
   ]
 }
