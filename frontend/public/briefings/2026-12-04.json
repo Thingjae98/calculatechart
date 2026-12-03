@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:58:55+09:00",
+  "is_sample": false,
+  "global": {
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,401.26",
+        "change_pct": -0.04
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,689.01",
+        "change_pct": -0.45
+      },
+      {
+        "name": "Dow",
+        "value": "51,257.32",
+        "change_pct": 0.63
+      }
+    ],
+    "sox": {
+      "value": "9,626.80",
+      "change_pct": -2.59,
+      "components": [
+        {
+          "name": "엔비디아 (NVDA)",
+          "value": "151.72",
+          "change_pct": -3
+        }
+      ]
+    },
+    "macro": [
+      {
+        "name": "원/달러 환율 (12/3 국내 마감)",
+        "value": "1,321.3원",
+        "change": "-4.9원",
+        "tone": "up"
+      }
+    ],
+    "headlines": [
+      "미국 증시는 다우만 7거래일째 오르고 나스닥은 내렸어요. 기술주에서 헬스케어·금융주로 돈이 옮겨갔어요.",
+      "엔비디아 CEO가 AI 반도체의 중국 우회 유입 의혹을 부인하지 않았다는 보도가 나오며 반도체주가 약해졌어요.",
+      "반도체 지수는 3일 연속 오른 뒤 2.59% 내리며 차익 실현이 나왔어요."
+    ]
+  },
+  "domestic": {
+    "direction": "조정 가능성",
+    "tone": "flat",
+    "rationale": [
+      "어제 코스피는 외국인·기관이 함께 사며 3% 넘게 올랐지만, 간밤 미국 반도체주가 크게 내려 오늘은 쉬어갈 수 있어요.",
+      "환율이 1,320원대로 내려와 외국인 매수에는 우호적이에요."
+    ],
+    "headlines": [
+      "코스피 3.17% 상승한 5,518.27 마감, 외국인 약 7천억원대 순매수",
+      "코스닥도 3.27% 오른 756.13 마감",
+      "삼성전자 20만원선, SK하이닉스 133만원대 회복"
+    ],
+    "levels": "코스피 5,500선 지켜내는지가 관건 (어제 종가 5,518)"
+  },
+  "semis": {
+    "samsung": {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "direction": "약보합",
+      "tone": "flat",
+      "momentum": "어제 2.81% 올라 20만1천원에 마감. 간밤 미국 반도체주 약세로 시초가는 눌릴 수 있어요.",
+      "strategy": "급하게 쫓아 사지 말고, 20만원선이 지켜지는지 보며 보유하세요."
+    },
+    "hynix": {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "direction": "약보합",
+      "tone": "flat",
+      "momentum": "어제 3.56% 올라 133만7천원에 마감. 미국 반도체 하락과 엔비디아 부담이 변수예요.",
+      "strategy": "단기로 많이 올랐으니 신규 매수는 눌림을 기다리고, 보유분은 흐름을 지켜보세요."
+    }
+  },
+  "top_caps": {
+    "kospi": [
+      {
+        "ticker": "095570",
+        "name": "AJ네트웍스",
+        "market": "KOSPI",
+        "close": "4,110",
+        "change_pct": 2.37,
+        "support": "3,863",
+        "resistance": "4,366",
+        "score": 80
+      },
+      {
+        "ticker": "006840",
+        "name": "AK홀딩스",
+        "market": "KOSPI",
+        "close": "8,150",
+        "change_pct": 1.12,
+        "support": "7,589",
+        "resistance": "8,292",
+        "score": 40
+      },
+      {
+        "ticker": "027410",
+        "name": "BGF",
+        "market": "KOSPI",
+        "close": "3,640",
+        "change_pct": 2.68,
+        "support": "3,615",
+        "resistance": "4,059",
+        "score": 93
+      },
+      {
+        "ticker": "282330",
+        "name": "BGF리테일",
+        "market": "KOSPI",
+        "close": "130,800",
+        "change_pct": -1.13,
+        "support": "125,652",
+        "resistance": "144,365",
+        "score": 53
+      },
+      {
+        "ticker": "138930",
+        "name": "BNK금융지주",
+        "market": "KOSPI",
+        "close": "13,280",
+        "change_pct": 0.53,
+        "support": "11,690",
+        "resistance": "13,780",
+        "score": 70
+      }
+    ],
+    "kosdaq": [
+      {
+        "ticker": "060310",
+        "name": "3S",
+        "market": "KOSDAQ",
+        "close": "1,310",
+        "change_pct": 1.87,
+        "support": "1,073",
+        "resistance": "1,337",
+        "score": 70
+      },
+      {
+        "ticker": "054620",
+        "name": "APS",
+        "market": "KOSDAQ",
+        "close": "3,890",
+        "change_pct": 1.83,
+        "support": "3,595",
+        "resistance": "4,090",
+        "score": 69
+      },
+      {
+        "ticker": "079810",
+        "name": "APS이노베이션",
+        "market": "KOSDAQ",
+        "close": "3,190",
+        "change_pct": 2.57,
+        "support": "2,804",
+        "resistance": "3,823",
+        "score": 65
+      },
+      {
+        "ticker": "265520",
+        "name": "AP시스템",
+        "market": "KOSDAQ",
+        "close": "16,010",
+        "change_pct": 3.76,
+        "support": "15,667",
+        "resistance": "16,900",
+        "score": 76
+      },
+      {
+        "ticker": "211270",
+        "name": "AP위성",
+        "market": "KOSDAQ",
+        "close": "10,500",
+        "change_pct": 8.58,
+        "support": "7,780",
+        "resistance": "11,450",
+        "score": 72
+      }
+    ],
+    "as_of": "2026-12-03"
+  },
+  "checklist": [
+    "개장 직후 반도체(삼성전자·SK하이닉스)가 미국 약세를 얼마나 따라가는지 보기",
+    "외국인 순매수가 이어지는지 확인",
+    "코스피 5,500선 유지 여부 확인"
+  ]
+}
