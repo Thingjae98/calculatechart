@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:58:55+09:00",
+  "generated_at": "2026-12-04T19:36:27+09:00",
   "is_sample": false,
   "global": {
     "indices": [
@@ -83,51 +83,51 @@
         "ticker": "095570",
         "name": "AJ네트웍스",
         "market": "KOSPI",
-        "close": "4,110",
-        "change_pct": 2.37,
+        "close": "4,020",
+        "change_pct": -2.19,
         "support": "3,863",
         "resistance": "4,366",
-        "score": 80
+        "score": 60
       },
       {
         "ticker": "006840",
         "name": "AK홀딩스",
         "market": "KOSPI",
-        "close": "8,150",
-        "change_pct": 1.12,
+        "close": "8,120",
+        "change_pct": -0.37,
         "support": "7,589",
-        "resistance": "8,292",
+        "resistance": "8,291",
         "score": 40
       },
       {
         "ticker": "027410",
         "name": "BGF",
         "market": "KOSPI",
-        "close": "3,640",
-        "change_pct": 2.68,
-        "support": "3,615",
+        "close": "3,575",
+        "change_pct": -1.79,
+        "support": "3,375",
         "resistance": "4,059",
-        "score": 93
+        "score": 54
       },
       {
         "ticker": "282330",
         "name": "BGF리테일",
         "market": "KOSPI",
-        "close": "130,800",
-        "change_pct": -1.13,
+        "close": "131,100",
+        "change_pct": 0.23,
         "support": "125,652",
         "resistance": "144,365",
-        "score": 53
+        "score": 57
       },
       {
         "ticker": "138930",
         "name": "BNK금융지주",
         "market": "KOSPI",
-        "close": "13,280",
-        "change_pct": 0.53,
+        "close": "13,160",
+        "change_pct": -0.9,
         "support": "11,690",
         "resistance": "13,780",
-        "score": 70
+        "score": 80
       }
     ],
     "kosdaq": [
@@ -135,54 +135,54 @@
         "ticker": "060310",
         "name": "3S",
         "market": "KOSDAQ",
-        "close": "1,310",
-        "change_pct": 1.87,
+        "close": "1,275",
+        "change_pct": -2.67,
         "support": "1,073",
         "resistance": "1,337",
-        "score": 70
+        "score": 72
       },
       {
         "ticker": "054620",
         "name": "APS",
         "market": "KOSDAQ",
-        "close": "3,890",
-        "change_pct": 1.83,
+        "close": "3,775",
+        "change_pct": -2.96,
         "support": "3,595",
-        "resistance": "4,090",
-        "score": 69
+        "resistance": "4,092",
+        "score": 64
       },
       {
         "ticker": "079810",
         "name": "APS이노베이션",
         "market": "KOSDAQ",
-        "close": "3,190",
-        "change_pct": 2.57,
+        "close": "3,130",
+        "change_pct": -1.88,
         "support": "2,804",
-        "resistance": "3,823",
-        "score": 65
+        "resistance": "3,527",
+        "score": 54
       },
       {
         "ticker": "265520",
         "name": "AP시스템",
         "market": "KOSDAQ",
-        "close": "16,010",
-        "change_pct": 3.76,
-        "support": "15,667",
+        "close": "15,190",
+        "change_pct": -5.12,
+        "support": "13,790",
         "resistance": "16,900",
-        "score": 76
+        "score": 55
       },
       {
         "ticker": "211270",
         "name": "AP위성",
         "market": "KOSDAQ",
-        "close": "10,500",
-        "change_pct": 8.58,
+        "close": "9,620",
+        "change_pct": -8.38,
         "support": "7,780",
-        "resistance": "11,450",
-        "score": 72
+        "resistance": "10,063",
+        "score": 70
       }
     ],
-    "as_of": "2026-12-03"
+    "as_of": "2026-12-04"
   },
   "checklist": [
     "개장 직후 반도체(삼성전자·SK하이닉스)가 미국 약세를 얼마나 따라가는지 보기",
