@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:04:39+09:00",
+  "is_sample": false,
+  "global": {
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,222.54",
+        "change_pct": -1.02
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,826.04",
+        "change_pct": -1.49
+      },
+      {
+        "name": "Dow",
+        "value": "50,420.61",
+        "change_pct": -0.67
+      }
+    ],
+    "sox": {
+      "value": null,
+      "change_pct": -3.96,
+      "components": [
+        {
+          "name": "엔비디아 (NVDA)",
+          "value": "130.87",
+          "change_pct": -5.72
+        },
+        {
+          "name": "TSMC (TSM)",
+          "value": null,
+          "change_pct": -4.91
+        },
+        {
+          "name": "브로드컴 (AVGO)",
+          "value": null,
+          "change_pct": -2.19
+        }
+      ]
+    },
+    "macro": [
+      {
+        "name": "원/달러 환율 (12/7 국내 마감)",
+        "value": "1,314.4원",
+        "change": "-8.3원",
+        "tone": "up"
+      }
+    ],
+    "headlines": [
+      "미국 증시가 또 내렸어요. 나스닥 1.49%, 반도체 지수는 약 4% 떨어졌어요.",
+      "엔비디아가 분기 보고서 제출을 미루고 내부 관리 문제가 알려져 5.7% 하락했어요. 마이크론·샌디스크 등 메모리주도 크게 밀렸어요.",
+      "이번 주 수요일(12/9) 미국 금리 결정을 앞두고 금리 인상 가능성이 높게 거론돼 부담이 커요."
+    ]
+  },
+  "domestic": {
+    "direction": "약세 출발 우려",
+    "tone": "down",
+    "rationale": [
+      "미국 반도체주가 크게 빠지고 야간선물도 1% 넘게 내려, 오늘 코스피는 약하게 시작할 가능성이 커요.",
+      "외국인이 이틀 연속 판 점(어제 약 5,900억원)과 환율 안정(1,310원대)이 서로 부딪혀요."
+    ],
+    "headlines": [
+      "코스피 어제 0.34% 내린 5,223.94 마감, 외국인 5,863억원 순매도",
+      "삼성전자 185,500원(-1.75%), SK하이닉스 1,234,000원(-1.52%)으로 마감",
+      "삼성전자가 미국 모덱서스 인수 협상 중이라는 보도가 나왔어요."
+    ],
+    "levels": "코스피 5,130선(어제 장중 저점)이 지켜지는지, 외국인 매도가 멈추는지가 관건"
+  },
+  "semis": {
+    "samsung": {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "direction": "약세 우려",
+      "tone": "down",
+      "momentum": "미국 반도체주 급락과 외국인 매도가 부담이에요. 인수 협상 보도는 지켜볼 소식이에요.",
+      "strategy": "오늘은 서두르지 말고 관망하세요. 보유 중이면 장 초반 흐름을 보고 판단하세요."
+    },
+    "hynix": {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "direction": "약세 우려",
+      "tone": "down",
+      "momentum": "미국에서 SK하이닉스 ADR이 약 6% 빠졌고, 메모리 가격이 고점이라는 걱정이 커졌어요.",
+      "strategy": "신규 매수는 미루고, 하락폭이 안정되는지 확인한 뒤 대응하세요."
+    }
+  },
+  "top_caps": {
+    "kospi": [
+      {
+        "ticker": "402340",
+        "name": "SK스퀘어",
+        "market": "KOSPI",
+        "close": "772,000",
+        "change_pct": 0.65,
+        "support": "768,000",
+        "resistance": "902,000",
+        "score": 52
+      },
+      {
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
+        "market": "KOSPI",
+        "close": "324,000",
+        "change_pct": 6.4,
+        "support": "289,061",
+        "resistance": "373,427",
+        "score": 63
+      },
+      {
+        "ticker": "009150",
+        "name": "삼성전기",
+        "market": "KOSPI",
+        "close": "967,000",
+        "change_pct": 0.94,
+        "support": "865,000",
+        "resistance": "1,104,000",
+        "score": 67
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "market": "KOSPI",
+        "close": "1,358,000",
+        "change_pct": 1.65,
+        "support": "1,291,520",
+        "resistance": "1,442,018",
+        "score": 54
+      },
+      {
+        "ticker": "105560",
+        "name": "KB금융",
+        "market": "KOSPI",
+        "close": "154,700",
+        "change_pct": 3.34,
+        "support": "146,097",
+        "resistance": "162,319",
+        "score": 61
+      }
+    ],
+    "kosdaq": [
+      {
+        "ticker": "196170",
+        "name": "알테오젠",
+        "market": "KOSDAQ",
+        "close": "182,900",
+        "change_pct": 1.55,
+        "support": "152,500",
+        "resistance": "199,900",
+        "score": 63
+      },
+      {
+        "ticker": "247540",
+        "name": "에코프로비엠",
+        "market": "KOSDAQ",
+        "close": "96,900",
+        "change_pct": 10.36,
+        "support": "86,910",
+        "resistance": "97,500",
+        "score": 59
+      },
+      {
+        "ticker": "086520",
+        "name": "에코프로",
+        "market": "KOSDAQ",
+        "close": "74,900",
+        "change_pct": 7.46,
+        "support": "61,610",
+        "resistance": "77,780",
+        "score": 69
+      },
+      {
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
+        "market": "KOSDAQ",
+        "close": "519,000",
+        "change_pct": -0.57,
+        "support": "432,908",
+        "resistance": "528,513",
+        "score": 63
+      },
+      {
+        "ticker": "036930",
+        "name": "주성엔지니어링",
+        "market": "KOSDAQ",
+        "close": "154,200",
+        "change_pct": 5.04,
+        "support": "126,496",
+        "resistance": "184,617",
+        "score": 68
+      }
+    ],
+    "as_of": "2026-12-08"
+  },
+  "checklist": [
+    "개장 직후 외국인이 계속 파는지, 사는 쪽으로 돌아서는지 보세요.",
+    "삼성전자·SK하이닉스가 어제 저점 아래로 내려가는지 확인하세요.",
+    "수요일 미국 금리 결정 전까지는 무리한 매수를 피하세요."
+  ]
+}
