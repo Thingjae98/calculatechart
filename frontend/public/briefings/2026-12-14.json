@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:28:36+09:00",
+  "is_sample": false,
+  "global": {
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,066.17",
+        "change_pct": 0.3
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,587.96",
+        "change_pct": 1.1
+      },
+      {
+        "name": "Dow",
+        "value": "48,993.88",
+        "change_pct": -0.3
+      }
+    ],
+    "sox": {
+      "value": "9,167.84",
+      "change_pct": 4.24,
+      "components": [
+        {
+          "name": "엔비디아 (NVDA)",
+          "value": "127.53",
+          "change_pct": 1.56
+        },
+        {
+          "name": "TSMC (TSM)",
+          "value": "확인 불가",
+          "change_pct": 2.07
+        },
+        {
+          "name": "브로드컴 (AVGO)",
+          "value": "확인 불가",
+          "change_pct": 8.72
+        }
+      ]
+    },
+    "macro": [
+      {
+        "name": "원/달러 환율",
+        "value": "1,327.7원",
+        "change": "+6.5원 (주간 마감 기준)",
+        "tone": "flat"
+      },
+      {
+        "name": "미 국채 10년물",
+        "value": "확인 불가",
+        "change": "확인 불가",
+        "tone": "flat"
+      },
+      {
+        "name": "WTI 유가",
+        "value": "확인 불가",
+        "change": "큰 폭 하락 (약 -6%)",
+        "tone": "up"
+      }
+    ],
+    "headlines": [
+      "미국 증시, 전날 3% 가까운 폭락 뒤 하루 만에 진정 — 나스닥 +1.1%, 다우는 소폭 하락",
+      "반도체지수 +4.24% 반등: 브로드컴이 AI 반도체 매출 호조로 8%대 급등, TSMC 11월 매출도 전년 대비 60%대 증가",
+      "AI 데이터센터 자금난 우려(엔비디아 후원 업체의 건설 중단 보도)와 추가 금리 인상 우려는 여전 — 주간으로는 2주 연속 하락"
+    ]
+  },
+  "domestic": {
+    "direction": "반등 시도, 변동성 큼",
+    "tone": "flat",
+    "rationale": [
+      "금요일 코스피가 5.36% 급락(5,064)한 뒤 미국 반도체가 크게 반등해 오늘은 기술적 반등 기대가 있어요.",
+      "다만 외국인이 6거래일 연속 순매도(금요일 약 2.7조 원)라 반등이 약할 수 있어요.",
+      "금리 인상 우려와 AI 투자 자금 걱정이 풀린 것은 아니라 다시 흔들릴 수 있어요."
+    ],
+    "headlines": [
+      "코스피 5.36% 급락, 5,100선 붕괴 — 매도 사이드카 발동, 시총 상위 10종목 전부 하락",
+      "외국인 2.7조 원 순매도, 개인이 2.4조 원 순매수로 받아냄",
+      "코스닥도 3.53% 하락한 707.88로 마감"
+    ],
+    "levels": "코스피 5,100선 회복 여부가 1차 관건, 5,000선이 무너지면 추가 하락 주의"
+  },
+  "semis": {
+    "samsung": {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "direction": "반등 시도",
+      "tone": "flat",
+      "momentum": "금요일 5.89% 하락(175,900원). 미국 반도체 반등은 호재지만 외국인 매도가 계속되는지가 핵심이에요.",
+      "strategy": "급락 직후라 추격 매수는 서두르지 말고, 외국인 매도가 줄어드는지 보며 보유자는 지켜보세요."
+    },
+    "hynix": {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "direction": "반등 시도",
+      "tone": "flat",
+      "momentum": "금요일 8.12% 급락(1,165,000원). AI 반도체 수요 기대는 살아 있지만 AI 투자 자금 우려에 가장 민감해요.",
+      "strategy": "변동폭이 크니 한 번에 사지 말고 나눠서 접근하고, 장 초반 흐름을 먼저 확인하세요."
+    }
+  },
+  "top_caps": {
+    "kospi": [
+      {
+        "ticker": "402340",
+        "name": "SK스퀘어",
+        "market": "KOSPI",
+        "close": "690,000",
+        "change_pct": -1,
+        "support": "614,000",
+        "resistance": "902,000",
+        "score": 48
+      },
+      {
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
+        "market": "KOSPI",
+        "close": "344,000",
+        "change_pct": 2.69,
+        "support": "289,774",
+        "resistance": "373,427",
+        "score": 59
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "market": "KOSPI",
+        "close": "1,514,000",
+        "change_pct": 4.49,
+        "support": "1,476,833",
+        "resistance": "1,569,897",
+        "score": 63
+      },
+      {
+        "ticker": "009150",
+        "name": "삼성전기",
+        "market": "KOSPI",
+        "close": "915,000",
+        "change_pct": 0,
+        "support": "865,000",
+        "resistance": "1,104,000",
+        "score": 52
+      },
+      {
+        "ticker": "005380",
+        "name": "현대차",
+        "market": "KOSPI",
+        "close": "271,500",
+        "change_pct": -0.91,
+        "support": "240,500",
+        "resistance": "296,000",
+        "score": 62
+      }
+    ],
+    "kosdaq": [
+      {
+        "ticker": "196170",
+        "name": "알테오젠",
+        "market": "KOSDAQ",
+        "close": "183,000",
+        "change_pct": 7.46,
+        "support": "152,500",
+        "resistance": "199,900",
+        "score": 83
+      },
+      {
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
+        "market": "KOSDAQ",
+        "close": "567,000",
+        "change_pct": 1.25,
+        "support": "516,000",
+        "resistance": "600,000",
+        "score": 44
+      },
+      {
+        "ticker": "247540",
+        "name": "에코프로비엠",
+        "market": "KOSDAQ",
+        "close": "98,600",
+        "change_pct": 3.57,
+        "support": "86,910",
+        "resistance": "102,500",
+        "score": 78
+      },
+      {
+        "ticker": "086520",
+        "name": "에코프로",
+        "market": "KOSDAQ",
+        "close": "73,100",
+        "change_pct": 2.24,
+        "support": "61,610",
+        "resistance": "77,780",
+        "score": 67
+      },
+      {
+        "ticker": "036930",
+        "name": "주성엔지니어링",
+        "market": "KOSDAQ",
+        "close": "141,600",
+        "change_pct": -0.14,
+        "support": "126,755",
+        "resistance": "177,700",
+        "score": 52
+      }
+    ],
+    "as_of": "2026-12-14"
+  },
+  "checklist": [
+    "장 시작 직후 코스피가 5,100선을 회복하는지 확인",
+    "외국인 매도가 이어지는지, 줄어드는지 확인",
+    "삼성전자·SK하이닉스가 금요일 낙폭을 얼마나 되돌리는지 확인"
+  ]
+}
