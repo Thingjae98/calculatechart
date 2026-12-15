@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:22:25+09:00",
+  "is_sample": false,
+  "global": {
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "6,984.58",
+        "change_pct": -1.15
+      },
+      {
+        "name": "Nasdaq",
+        "value": "23,308.75",
+        "change_pct": -1.18
+      },
+      {
+        "name": "Dow",
+        "value": "48,499.55",
+        "change_pct": -1.01
+      }
+    ],
+    "sox": {
+      "value": "확인 불가",
+      "change_pct": -3.07,
+      "components": [
+        {
+          "name": "엔비디아 (NVDA)",
+          "value": "123.62",
+          "change_pct": -3.07
+        }
+      ]
+    },
+    "macro": [
+      {
+        "name": "원/달러 환율",
+        "value": "1,344.4원",
+        "change": "+22.1원",
+        "tone": "down"
+      },
+      {
+        "name": "미 국채 10년물",
+        "value": "약 4.86%",
+        "change": null,
+        "tone": "down"
+      }
+    ],
+    "headlines": [
+      "※ 이 브리핑의 미국 지수 수치는 확인된 가장 최근 마감(미국 12/14 월요일) 기준이에요. 12/15 마감은 확인하지 못했어요.",
+      "미국 증시는 AI 투자 자금 조달·고금리 장기화 우려로 1%대 하락, 반도체지수는 3% 넘게 빠졌어요.",
+      "오라클이 예상보다 좋은 실적을 내 시간외·선물이 반등했지만, 엔비디아는 중국용 AI칩 출하 중단 소식으로 부담이 남았어요."
+    ]
+  },
+  "domestic": {
+    "direction": "혼조 · 변동성 주의",
+    "tone": "flat",
+    "rationale": [
+      "어제 코스피는 외국인이 약 2.8조원을 팔아 2.36% 급락한 5,010선에 마감했어요. 미국 반도체 약세 영향이 이어질 수 있어요.",
+      "오라클 실적 호조로 선물이 반등해 낙폭을 일부 되돌릴 가능성도 있지만, 환율이 올라(원화 약세) 외국인 매도 부담은 남아 있어요."
+    ],
+    "headlines": [
+      "코스피 5,010.04 (-2.36%), 장중 4,899까지 밀렸다가 5,000선을 겨우 지켰어요.",
+      "코스닥은 740.52로 0.86% 올라 코스피와 다르게 반등했어요.",
+      "엔비디아의 중국용 AI칩 출하 중단 소식이 국내 반도체주에 부담이 되고 있어요."
+    ],
+    "levels": "코스피 5,000선 유지 여부가 핵심 · 어제 장중 저점 4,900선이 1차 지지"
+  },
+  "semis": {
+    "samsung": {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "direction": "관망",
+      "tone": "flat",
+      "momentum": "미국 반도체주 급락과 외국인 대규모 매도가 부담이에요. 오라클 호실적에 따른 반등 여부가 변수예요.",
+      "strategy": "급하게 사지 말고 장 초반 외국인 매도가 잦아드는지 본 뒤 판단하세요. 보유 중이면 지켜보세요."
+    },
+    "hynix": {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "direction": "관망",
+      "tone": "flat",
+      "momentum": "미국 반도체지수 -3% 영향을 먼저 받을 수 있어요. 17일 예정된 마이크론 실적이 다음 분수령이에요.",
+      "strategy": "변동폭이 클 수 있어요. 신규 매수는 마이크론 실적 이후로 미루고 무리한 추가 매수는 피하세요."
+    }
+  },
+  "top_caps": {
+    "kospi": [
+      {
+        "ticker": "402340",
+        "name": "SK스퀘어",
+        "market": "KOSPI",
+        "close": "673,000",
+        "change_pct": -1.75,
+        "support": "614,000",
+        "resistance": "681,000",
+        "score": 39
+      },
+      {
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
+        "market": "KOSPI",
+        "close": "346,500",
+        "change_pct": 1.02,
+        "support": "289,774",
+        "resistance": "373,427",
+        "score": 56
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "market": "KOSPI",
+        "close": "1,425,000",
+        "change_pct": -5.82,
+        "support": "1,353,024",
+        "resistance": "1,442,018",
+        "score": 55
+      },
+      {
+        "ticker": "009150",
+        "name": "삼성전기",
+        "market": "KOSPI",
+        "close": "907,000",
+        "change_pct": 0,
+        "support": "865,000",
+        "resistance": "1,104,000",
+        "score": 60
+      },
+      {
+        "ticker": "005380",
+        "name": "현대차",
+        "market": "KOSPI",
+        "close": "268,500",
+        "change_pct": -0.92,
+        "support": "240,500",
+        "resistance": "296,000",
+        "score": 57
+      }
+    ],
+    "kosdaq": [
+      {
+        "ticker": "196170",
+        "name": "알테오젠",
+        "market": "KOSDAQ",
+        "close": "178,700",
+        "change_pct": -2.67,
+        "support": "152,500",
+        "resistance": "199,900",
+        "score": 51
+      },
+      {
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
+        "market": "KOSDAQ",
+        "close": "610,000",
+        "change_pct": 8.16,
+        "support": "490,500",
+        "resistance": "633,000",
+        "score": 41
+      },
+      {
+        "ticker": "247540",
+        "name": "에코프로비엠",
+        "market": "KOSDAQ",
+        "close": "95,800",
+        "change_pct": -2.54,
+        "support": "86,467",
+        "resistance": "96,400",
+        "score": 50
+      },
+      {
+        "ticker": "086520",
+        "name": "에코프로",
+        "market": "KOSDAQ",
+        "close": "71,600",
+        "change_pct": -1.65,
+        "support": "61,610",
+        "resistance": "77,727",
+        "score": 64
+      },
+      {
+        "ticker": "036930",
+        "name": "주성엔지니어링",
+        "market": "KOSDAQ",
+        "close": "145,600",
+        "change_pct": 3.41,
+        "support": "126,755",
+        "resistance": "177,700",
+        "score": 64
+      }
+    ],
+    "as_of": "2026-12-15"
+  },
+  "checklist": [
+    "장 초반 외국인이 계속 파는지, 사는 쪽으로 돌아서는지 보기",
+    "코스피 5,000선을 지키는지 확인하기",
+    "환율이 1,340원대에서 더 오르는지 보기",
+    "17일 마이크론 실적 발표 전까지는 반도체 무리한 추가 매수 피하기"
+  ]
+}
