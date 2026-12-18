@@ -1,86 +1,74 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T10:46:21+09:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:25:46+09:00",
   "is_sample": false,
   "global": {
     "indices": [
       {
         "name": "S&P 500",
-        "value": "6,974.08",
-        "change_pct": 1.17
+        "value": "7,196.60",
+        "change_pct": 3.19
       },
       {
         "name": "Nasdaq",
-        "value": "23,448.50",
-        "change_pct": 1.48
+        "value": "24,420.18",
+        "change_pct": 4.14
       },
       {
         "name": "Dow",
-        "value": "47,916.42",
-        "change_pct": 0.43
+        "value": "48,973.79",
+        "change_pct": 2.21
       }
     ],
     "sox": {
-      "value": "확인 불가",
+      "value": null,
       "change_pct": null,
       "components": [
         {
           "name": "엔비디아 (NVDA)",
-          "value": "확인 불가",
-          "change_pct": 3.41
+          "value": null,
+          "change_pct": 11.75
         },
         {
-          "name": "TSMC (TSM)",
-          "value": "확인 불가",
-          "change_pct": null
-        },
-        {
-          "name": "브로드컴 (AVGO)",
-          "value": "확인 불가",
-          "change_pct": null
+          "name": "AMD",
+          "value": null,
+          "change_pct": 11.6
         }
       ]
     },
     "macro": [
       {
         "name": "원/달러 환율",
-        "value": "확인 불가",
-        "change": "확인 불가",
-        "tone": "flat"
-      },
-      {
-        "name": "미 국채 10년물",
-        "value": "4.90%",
-        "change": "+6bp",
-        "tone": "down"
+        "value": "1,344.8원",
+        "change": "-5.2원",
+        "tone": "up"
       },
       {
         "name": "WTI 유가",
-        "value": "$78.4",
-        "change": "+3.0%",
+        "value": "$80.57",
+        "change": "+3.37%",
         "tone": "down"
       }
     ],
     "headlines": [
-      "미 증시가 하루 만에 반등했어요. 반도체주가 크게 올라 나스닥이 1.5% 올랐어요.",
-      "애플과 마이크론이 미국 내 메모리 반도체 생산 계약(약 85억 달러)을 발표해 마이크론이 7.9% 올랐어요.",
-      "물가지표가 예상보다 높아 내년 1월 금리 인상 가능성이 커졌고, 달러는 강세예요.",
-      "중동 유조선 공격 소식에 유가가 3% 안팎 올랐어요."
+      "미국 증시 급반등: 나스닥 4%대, S&P500 3%대 상승 (올해 두 번째로 큰 상승일)",
+      "엔비디아 약 12% 급등, 반도체 ETF(SMH)도 약 8% 올라 AI 관련주 매도세가 진정되는 모습",
+      "마이크론 실적이 장 마감 후 발표 예정 — 결과에 따라 오늘 반도체주 방향이 갈릴 수 있음"
     ]
   },
   "domestic": {
     "direction": "상승 우세",
     "tone": "up",
     "rationale": [
-      "미국 반도체주 급반등이 삼성전자·SK하이닉스에 긍정적이에요.",
-      "달러 강세·금리 부담과 유가 상승은 외국인 수급에 부담이라 상승폭은 제한될 수 있어요."
+      "미국 반도체주 급반등이 삼성전자·SK하이닉스에 훈풍이 될 가능성이 큼. 환율도 1,340원대로 내려와 외국인 부담이 줄었어요.",
+      "다만 외국인이 10거래일째 팔고 있고, 유가 상승과 미국 금리 인상 기조는 부담이에요."
     ],
     "headlines": [
-      "미국 반도체주 급반등으로 국내 반도체주 반등 기대",
-      "애플·마이크론 미국 메모리 생산 계약, 메모리 업황에 관심",
-      "금리 인상 우려와 달러 강세는 여전한 부담"
+      "코스피 5,153.66 마감(+2.26%), 이틀 연속 상승 — 기관이 약 8,370억 원 순매수",
+      "외국인은 약 4,800억 원 순매도(10거래일째), 개인도 순매도",
+      "삼성전자 179,000원(+2.87%), SK하이닉스 1,224,000원(+4.08%) 마감"
     ],
-    "levels": "장 초반 반도체 반등이 이어지는지가 핵심이에요. 달러 강세로 외국인 매도가 나오면 상승폭이 줄 수 있어요."
+    "levels": "전날 코스피 종가 5,153.66 기준. 5,100선 유지 여부가 관건이에요."
   },
   "semis": {
     "samsung": {
@@ -88,16 +76,16 @@
       "ticker": "005930",
       "direction": "상승",
       "tone": "up",
-      "momentum": "미국 반도체주 반등과 메모리 관련 호재가 힘이 돼요. 외국인 매도 여부가 변수예요.",
-      "strategy": "갑자기 따라 사기보다 장 초반 흐름을 보고, 보유 중이면 유지하세요."
+      "momentum": "전날 17.9만 원으로 올랐고, 간밤 미국 반도체 급등이 이어질 전망이에요. 외국인 매도는 계속되는 점이 변수예요.",
+      "strategy": "보유자는 유지, 신규는 장 초반 급등 시 추격하지 말고 눌릴 때 나눠서 접근하세요."
     },
     "hynix": {
       "name": "SK하이닉스",
       "ticker": "000660",
       "direction": "상승",
       "tone": "up",
-      "momentum": "마이크론 급등으로 메모리 업종 분위기가 좋아요. 다만 금리·달러 부담은 남아 있어요.",
-      "strategy": "보유 중이면 지켜보고, 신규 진입은 시초가 급등을 피해 눌릴 때 나눠서 접근하세요."
+      "momentum": "엔비디아 급등의 직접 수혜가 기대돼요. 마이크론 실적 발표 결과가 큰 변수예요.",
+      "strategy": "이미 많이 오른 만큼 일부 이익 실현을 고려하고, 신규 진입은 마이크론 반응을 보고 나눠서 하세요."
     }
   },
   "top_caps": {
@@ -106,48 +94,48 @@
         "ticker": "095570",
         "name": "AJ네트웍스",
         "market": "KOSPI",
-        "close": "4,235",
-        "change_pct": -0.82,
+        "close": "4,245",
+        "change_pct": -0.24,
         "support": "3,863",
         "resistance": "4,366",
-        "score": 64
+        "score": 65
       },
       {
         "ticker": "006840",
         "name": "AK홀딩스",
         "market": "KOSPI",
-        "close": "8,440",
-        "change_pct": -3.54,
+        "close": "8,230",
+        "change_pct": -2.02,
         "support": "7,589",
-        "resistance": "9,240",
+        "resistance": "8,291",
         "score": 46
       },
       {
         "ticker": "027410",
         "name": "BGF",
         "market": "KOSPI",
-        "close": "4,485",
-        "change_pct": -0.88,
+        "close": "4,360",
+        "change_pct": -3,
         "support": "3,687",
-        "resistance": "5,220",
-        "score": 35
+        "resistance": "4,469",
+        "score": 41
       },
       {
         "ticker": "282330",
         "name": "BGF리테일",
         "market": "KOSPI",
-        "close": "141,700",
-        "change_pct": 0.64,
+        "close": "136,400",
+        "change_pct": -2.92,
         "support": "126,039",
         "resistance": "144,088",
-        "score": 56
+        "score": 52
       },
       {
         "ticker": "138930",
         "name": "BNK금융지주",
         "market": "KOSPI",
-        "close": "12,900",
-        "change_pct": 0.39,
+        "close": "13,100",
+        "change_pct": 1.16,
         "support": "11,690",
         "resistance": "13,819",
         "score": 56
@@ -158,8 +146,8 @@
         "ticker": "060310",
         "name": "3S",
         "market": "KOSDAQ",
-        "close": "1,252",
-        "change_pct": -0.63,
+        "close": "1,259",
+        "change_pct": -0.4,
         "support": "1,073",
         "resistance": "1,339",
         "score": 69
@@ -168,28 +156,28 @@
         "ticker": "054620",
         "name": "APS",
         "market": "KOSDAQ",
-        "close": "3,445",
-        "change_pct": -1.57,
+        "close": "3,480",
+        "change_pct": 1.02,
         "support": "3,253",
         "resistance": "4,077",
-        "score": 65
+        "score": 51
       },
       {
         "ticker": "079810",
         "name": "APS이노베이션",
         "market": "KOSDAQ",
-        "close": "3,135",
-        "change_pct": -1.1,
+        "close": "3,145",
+        "change_pct": -0.32,
         "support": "2,804",
         "resistance": "3,527",
-        "score": 56
+        "score": 60
       },
       {
         "ticker": "265520",
         "name": "AP시스템",
         "market": "KOSDAQ",
-        "close": "15,490",
-        "change_pct": 0.91,
+        "close": "15,580",
+        "change_pct": 0.06,
         "support": "13,400",
         "resistance": "16,900",
         "score": 86
@@ -198,18 +186,18 @@
         "ticker": "211270",
         "name": "AP위성",
         "market": "KOSDAQ",
-        "close": "10,240",
-        "change_pct": 0.49,
+        "close": "10,160",
+        "change_pct": 0.3,
         "support": "8,930",
         "resistance": "11,460",
-        "score": 67
+        "score": 61
       }
     ],
-    "as_of": "2026-12-17"
+    "as_of": "2026-12-18"
   },
   "checklist": [
-    "개장 직후 반도체주 반등이 이어지는지 확인하세요.",
-    "외국인이 사는지 파는지 보세요.",
-    "달러·원 환율이 더 오르는지 지켜보세요."
+    "개장 직후 삼성전자·SK하이닉스가 간밤 미국 상승을 이어가는지 확인",
+    "외국인 매도가 줄어드는지 (10거래일 연속 순매도 중)",
+    "환율이 1,340원대를 유지하는지, 마이크론 실적 반응은 어떤지"
   ]
 }
