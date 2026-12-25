@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:15:46+09:00",
+  "is_sample": false,
+  "global": {
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change_pct": 0.7
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15",
+        "change_pct": 0.6
+      },
+      {
+        "name": "Dow",
+        "value": "50,539.15",
+        "change_pct": 0.86
+      }
+    ],
+    "sox": {
+      "value": null,
+      "change_pct": -0.9,
+      "components": [
+        {
+          "name": "엔비디아 (NVDA)",
+          "value": "141.83",
+          "change_pct": 0.72
+        }
+      ]
+    },
+    "macro": [],
+    "headlines": [
+      "미국·중국이 무역 휴전을 6개월 연장(2027년 7월 10일까지)하기로 해 크리스마스이브 증시가 올랐어요.",
+      "미국 증시는 크리스마스이브라 오후 1시에 일찍 끝났고, 25일은 휴장이에요.",
+      "트럼프 대통령이 중국 AI 반도체 수출 규제 강화 법안에 서명하겠다고 밝혀 반도체주는 약세였어요."
+    ]
+  },
+  "domestic": {
+    "direction": "휴장 (크리스마스)",
+    "tone": "flat",
+    "rationale": [
+      "오늘(12/25)은 크리스마스로 한국 증시가 쉬는 날이라 거래가 없어요.",
+      "어제 코스피는 기관이 1.5조원 넘게 사며 0.44% 올랐지만, 외국인은 4천억원대를 팔았어요."
+    ],
+    "headlines": [
+      "코스피는 12/24 5,246.43으로 마감했어요(+0.44%).",
+      "코스닥은 737.23으로 0.45% 내렸어요.",
+      "외국인은 하루 만에 다시 순매도로 돌아섰어요."
+    ],
+    "levels": "다음 개장일(12/28)에 코스피 5,300선을 넘을 수 있을지가 관건이에요."
+  },
+  "semis": {
+    "samsung": {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "direction": "관망",
+      "tone": "flat",
+      "momentum": "어제 1.6% 올라 183,700원에 마감했어요. 기관이 5,540억원어치 샀어요.",
+      "strategy": "오늘은 휴장이에요. 보유 중이라면 그대로 두고, 신규 매수는 다음 개장일 흐름을 본 뒤 정하세요."
+    },
+    "hynix": {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "direction": "관망",
+      "tone": "flat",
+      "momentum": "장중 120만원을 넘었다가 117만 8천원(+0.08%)에 마감했어요. 미국 반도체 지수가 내린 점은 부담이에요.",
+      "strategy": "오늘은 휴장이에요. 급하게 움직이지 말고 다음 개장일 외국인 수급을 확인하세요."
+    }
+  },
+  "top_caps": {
+    "kospi": [
+      {
+        "ticker": "402340",
+        "name": "SK스퀘어",
+        "market": "KOSPI",
+        "close": "712,000",
+        "change_pct": 2.01,
+        "support": "620,904",
+        "resistance": "902,000",
+        "score": 58
+      },
+      {
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
+        "market": "KOSPI",
+        "close": "338,000",
+        "change_pct": -3.43,
+        "support": "289,327",
+        "resistance": "373,427",
+        "score": 55
+      },
+      {
+        "ticker": "009150",
+        "name": "삼성전기",
+        "market": "KOSPI",
+        "close": "932,000",
+        "change_pct": -0.43,
+        "support": "865,407",
+        "resistance": "1,104,000",
+        "score": 44
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "market": "KOSPI",
+        "close": "1,426,000",
+        "change_pct": -0.77,
+        "support": "1,256,141",
+        "resistance": "1,442,018",
+        "score": 70
+      },
+      {
+        "ticker": "005380",
+        "name": "현대차",
+        "market": "KOSPI",
+        "close": "326,000",
+        "change_pct": 2.84,
+        "support": "289,000",
+        "resistance": "338,000",
+        "score": 49
+      }
+    ],
+    "kosdaq": [
+      {
+        "ticker": "196170",
+        "name": "알테오젠",
+        "market": "KOSDAQ",
+        "close": "176,600",
+        "change_pct": -2.65,
+        "support": "152,500",
+        "resistance": "199,900",
+        "score": 59
+      },
+      {
+        "ticker": "247540",
+        "name": "에코프로비엠",
+        "market": "KOSDAQ",
+        "close": "94,300",
+        "change_pct": -2.08,
+        "support": "86,467",
+        "resistance": "102,500",
+        "score": 52
+      },
+      {
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
+        "market": "KOSDAQ",
+        "close": "537,000",
+        "change_pct": 2.09,
+        "support": "516,000",
+        "resistance": "600,000",
+        "score": 68
+      },
+      {
+        "ticker": "086520",
+        "name": "에코프로",
+        "market": "KOSDAQ",
+        "close": "68,100",
+        "change_pct": -3.81,
+        "support": "61,610",
+        "resistance": "77,547",
+        "score": 60
+      },
+      {
+        "ticker": "036930",
+        "name": "주성엔지니어링",
+        "market": "KOSDAQ",
+        "close": "141,500",
+        "change_pct": -0.56,
+        "support": "126,755",
+        "resistance": "177,700",
+        "score": 47
+      }
+    ],
+    "as_of": "2026-12-25"
+  },
+  "checklist": [
+    "오늘은 한국 증시 휴장이에요. 다음 개장일은 12/28(월)이에요.",
+    "외국인이 다시 사는 쪽으로 돌아오는지 확인하세요.",
+    "미국 반도체 규제 법안이 삼성전자·SK하이닉스에 미치는 영향을 지켜보세요."
+  ]
+}

@@ -1,204 +1,185 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T10:22:34+09:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:15:46+09:00",
   "is_sample": false,
   "global": {
     "indices": [
       {
         "name": "S&P 500",
-        "value": "7,378.44",
-        "change_pct": 0.8
+        "value": "7,430.93",
+        "change_pct": 0.7
       },
       {
         "name": "Nasdaq",
-        "value": "25,028.96",
-        "change_pct": 1.1
+        "value": "25,187.15",
+        "change_pct": 0.6
       },
       {
         "name": "Dow",
-        "value": "50,106.46",
-        "change_pct": 0.7
+        "value": "50,539.15",
+        "change_pct": 0.86
       }
     ],
     "sox": {
-      "value": "-",
-      "change_pct": null,
+      "value": null,
+      "change_pct": -0.9,
       "components": [
         {
           "name": "엔비디아 (NVDA)",
-          "value": "-",
-          "change_pct": null
+          "value": "141.83",
+          "change_pct": 0.72
         }
       ]
     },
-    "macro": [
-      {
-        "name": "원/달러 환율",
-        "value": "1,338.9원",
-        "change": "-0.4원 (서울장 마감)",
-        "tone": "flat"
-      },
-      {
-        "name": "미 국채 10년물",
-        "value": "-",
-        "change": "확인 못함",
-        "tone": "flat"
-      },
-      {
-        "name": "WTI 유가",
-        "value": "-",
-        "change": "확인 못함",
-        "tone": "flat"
-      }
-    ],
+    "macro": [],
     "headlines": [
-      "뉴욕증시가 반등했어요. 나스닥은 약 1.1% 올랐고 엔비디아가 반도체주 반등을 이끌었어요.",
-      "전날 반도체가 급락했던 중국 수출 제한 법안에 대해 트럼프 대통령이 '무역전쟁을 부를 수 있다'며 의문을 표했어요.",
-      "물가가 여전히 높고 성장률도 강해, 1월 금리 인상 가능성이 계속 거론돼요. 미국 시장은 오늘 크리스마스 이브로 일찍 닫아요."
+      "미국·중국이 무역 휴전을 6개월 연장(2027년 7월 10일까지)하기로 해 크리스마스이브 증시가 올랐어요.",
+      "미국 증시는 크리스마스이브라 오후 1시에 일찍 끝났고, 25일은 휴장이에요.",
+      "트럼프 대통령이 중국 AI 반도체 수출 규제 강화 법안에 서명하겠다고 밝혀 반도체주는 약세였어요."
     ]
   },
   "domestic": {
-    "direction": "소폭 상승 시도 (반도체 반등 기대)",
+    "direction": "휴장 (크리스마스)",
     "tone": "flat",
     "rationale": [
-      "어제 코스피는 기관이 약 9,600억 원을 사며 0.97% 올라 5,223에 마감했어요. 간밤 미국 반도체 반등은 오늘 긍정적이에요.",
-      "다만 금리 인상 가능성과 중국 반도체 수출 제한 법안 불확실성이 남아 있어 외국인 수급은 지켜봐야 해요."
+      "오늘(12/25)은 크리스마스로 한국 증시가 쉬는 날이라 거래가 없어요.",
+      "어제 코스피는 기관이 1.5조원 넘게 사며 0.44% 올랐지만, 외국인은 4천억원대를 팔았어요."
     ],
     "headlines": [
-      "코스피는 5,223.44로 0.97% 올랐고, 장중 5,300선을 넘었다가 상승폭을 줄였어요.",
-      "외국인은 13거래일 연속 팔다가 어제 순매수 쪽으로 돌아섰다는 보도가 있으나 집계마다 달라요.",
-      "코스닥은 0.50% 내려 740.53에 마감했어요."
+      "코스피는 12/24 5,246.43으로 마감했어요(+0.44%).",
+      "코스닥은 737.23으로 0.45% 내렸어요.",
+      "외국인은 하루 만에 다시 순매도로 돌아섰어요."
     ],
-    "levels": "코스피 5,300선 안착 여부가 관건, 5,200선 아래로 밀리면 조심"
+    "levels": "다음 개장일(12/28)에 코스피 5,300선을 넘을 수 있을지가 관건이에요."
   },
   "semis": {
     "samsung": {
       "name": "삼성전자",
       "ticker": "005930",
-      "direction": "반등 시도",
+      "direction": "관망",
       "tone": "flat",
-      "momentum": "간밤 엔비디아 등 미국 반도체 반등이 긍정적이지만, 어제 국내 반도체는 약세였고 외국인 수급이 변수예요.",
-      "strategy": "무리하게 사지 말고 보유자는 유지하세요. 외국인이 계속 사는지 확인한 뒤 판단하세요."
+      "momentum": "어제 1.6% 올라 183,700원에 마감했어요. 기관이 5,540억원어치 샀어요.",
+      "strategy": "오늘은 휴장이에요. 보유 중이라면 그대로 두고, 신규 매수는 다음 개장일 흐름을 본 뒤 정하세요."
     },
     "hynix": {
       "name": "SK하이닉스",
       "ticker": "000660",
-      "direction": "반등 시도",
+      "direction": "관망",
       "tone": "flat",
-      "momentum": "미국 반도체 반등은 호재지만 중국 수출 제한 법안 불확실성이 남아 있어요.",
-      "strategy": "보유는 유지하고 신규 매수는 장 초반 흐름을 본 뒤 나눠서 하세요."
+      "momentum": "장중 120만원을 넘었다가 117만 8천원(+0.08%)에 마감했어요. 미국 반도체 지수가 내린 점은 부담이에요.",
+      "strategy": "오늘은 휴장이에요. 급하게 움직이지 말고 다음 개장일 외국인 수급을 확인하세요."
     }
   },
   "top_caps": {
     "kospi": [
       {
-        "ticker": "095570",
-        "name": "AJ네트웍스",
+        "ticker": "402340",
+        "name": "SK스퀘어",
         "market": "KOSPI",
-        "close": "4,430",
-        "change_pct": -0.45,
-        "support": "3,863",
-        "resistance": "4,551",
+        "close": "712,000",
+        "change_pct": 2.01,
+        "support": "620,904",
+        "resistance": "902,000",
         "score": 58
       },
       {
-        "ticker": "006840",
-        "name": "AK홀딩스",
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
         "market": "KOSPI",
-        "close": "8,400",
-        "change_pct": -3.11,
-        "support": "7,589",
-        "resistance": "9,256",
+        "close": "338,000",
+        "change_pct": -3.43,
+        "support": "289,327",
+        "resistance": "373,427",
+        "score": 55
+      },
+      {
+        "ticker": "009150",
+        "name": "삼성전기",
+        "market": "KOSPI",
+        "close": "932,000",
+        "change_pct": -0.43,
+        "support": "865,407",
+        "resistance": "1,104,000",
+        "score": 44
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "market": "KOSPI",
+        "close": "1,426,000",
+        "change_pct": -0.77,
+        "support": "1,256,141",
+        "resistance": "1,442,018",
+        "score": 70
+      },
+      {
+        "ticker": "005380",
+        "name": "현대차",
+        "market": "KOSPI",
+        "close": "326,000",
+        "change_pct": 2.84,
+        "support": "289,000",
+        "resistance": "338,000",
         "score": 49
-      },
-      {
-        "ticker": "027410",
-        "name": "BGF",
-        "market": "KOSPI",
-        "close": "5,560",
-        "change_pct": 0.72,
-        "support": "4,560",
-        "resistance": "5,710",
-        "score": 38
-      },
-      {
-        "ticker": "282330",
-        "name": "BGF리테일",
-        "market": "KOSPI",
-        "close": "139,100",
-        "change_pct": -2.52,
-        "support": "126,039",
-        "resistance": "144,088",
-        "score": 58
-      },
-      {
-        "ticker": "138930",
-        "name": "BNK금융지주",
-        "market": "KOSPI",
-        "close": "13,980",
-        "change_pct": 2.12,
-        "support": "12,317",
-        "resistance": "16,630",
-        "score": 68
       }
     ],
     "kosdaq": [
       {
-        "ticker": "060310",
-        "name": "3S",
+        "ticker": "196170",
+        "name": "알테오젠",
         "market": "KOSDAQ",
-        "close": "1,285",
-        "change_pct": -0.31,
-        "support": "1,073",
-        "resistance": "1,341",
-        "score": 61
+        "close": "176,600",
+        "change_pct": -2.65,
+        "support": "152,500",
+        "resistance": "199,900",
+        "score": 59
       },
       {
-        "ticker": "054620",
-        "name": "APS",
+        "ticker": "247540",
+        "name": "에코프로비엠",
         "market": "KOSDAQ",
-        "close": "3,425",
-        "change_pct": -1.72,
-        "support": "3,253",
-        "resistance": "4,077",
-        "score": 79
+        "close": "94,300",
+        "change_pct": -2.08,
+        "support": "86,467",
+        "resistance": "102,500",
+        "score": 52
       },
       {
-        "ticker": "079810",
-        "name": "APS이노베이션",
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
         "market": "KOSDAQ",
-        "close": "3,060",
-        "change_pct": -0.49,
-        "support": "2,803",
-        "resistance": "3,527",
-        "score": 48
+        "close": "537,000",
+        "change_pct": 2.09,
+        "support": "516,000",
+        "resistance": "600,000",
+        "score": 68
       },
       {
-        "ticker": "265520",
-        "name": "AP시스템",
+        "ticker": "086520",
+        "name": "에코프로",
         "market": "KOSDAQ",
-        "close": "15,190",
-        "change_pct": 0.33,
-        "support": "13,400",
-        "resistance": "17,400",
-        "score": 48
+        "close": "68,100",
+        "change_pct": -3.81,
+        "support": "61,610",
+        "resistance": "77,547",
+        "score": 60
       },
       {
-        "ticker": "211270",
-        "name": "AP위성",
+        "ticker": "036930",
+        "name": "주성엔지니어링",
         "market": "KOSDAQ",
-        "close": "14,080",
-        "change_pct": 0.36,
-        "support": "13,400",
-        "resistance": "16,500",
-        "score": 41
+        "close": "141,500",
+        "change_pct": -0.56,
+        "support": "126,755",
+        "resistance": "177,700",
+        "score": 47
       }
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
   },
   "checklist": [
-    "외국인이 오늘도 순매수를 이어가는지 보세요.",
-    "코스피 5,300선을 넘는지, 5,200선을 지키는지 보세요.",
-    "반도체(삼성전자·SK하이닉스)가 미국 반등을 따라가는지 보세요."
+    "오늘은 한국 증시 휴장이에요. 다음 개장일은 12/28(월)이에요.",
+    "외국인이 다시 사는 쪽으로 돌아오는지 확인하세요.",
+    "미국 반도체 규제 법안이 삼성전자·SK하이닉스에 미치는 영향을 지켜보세요."
   ]
 }
